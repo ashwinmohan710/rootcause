@@ -39,6 +39,7 @@ nav i { position: absolute; top: 2px; right: 2px; width: 7px; height: 7px; borde
 .strip input { position: absolute; inset: 0; width: 100%; margin: 0; opacity: 0.75; accent-color: var(--ink); background: transparent; appearance: none; cursor: pointer; }
 .strip input::-webkit-slider-thumb { appearance: none; width: 4px; height: 36px; background: var(--ink); border: 0; }
 .strip input::-moz-range-thumb { width: 4px; height: 36px; background: var(--ink); border: 0; }
+.swipe { display: none; color: var(--soft); font-size: 12px; }
 .hint { margin-top: 12px; color: var(--soft); font-size: 13px; }
 .sensors { margin-top: 14px; }
 .reading { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.8fr) minmax(0, 1.5fr); gap: 10px; align-items: center; border-top: 1px solid var(--line); padding: 5px 0; font-size: 13px; }
@@ -67,4 +68,4 @@ aside { display: grid; gap: 16px; }
 .bars span { display: block; background: var(--ink); min-height: 1px; }
 .bars small { font-size: 10px; color: var(--soft); transform: translateY(14px); height: 0; }
 .source { color: var(--soft); }
-@media (max-width: 900px) { main { grid-template-columns: minmax(0, 1fr); padding: 10px; } .bars { gap: 2px; } .diagram { min-width: 560px; } .diagram text { font-size: 17px; } .diagram text.share { font-size: 15px; } .diagram text.note { display: none; } .timeline { flex-wrap: wrap; } .strip { flex-basis: 100%; } }
+@media (max-width: 900px) { main { grid-template-columns: minmax(0, 1fr); padding: 10px; } .bars { gap: 2px; } .diagram { min-width: 560px; } .diagram text { font-size: 17px; } .diagram text.share { font-size: 15px; } .diagram text.note { display: none; } .timeline { flex-wrap: wrap; } .strip { flex-basis: 100%; } .swipe { display: block; } }

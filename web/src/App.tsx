@@ -92,6 +92,7 @@ export function App() {
         <div className="scroll">
           <Diagram blame={why?.blame ?? {}} selected={picked} onPick={(key) => setPicked(key === picked ? null : key)} />
         </div>
+        <p className="swipe">Swipe the diagram to see the whole plant.</p>
         <div className="timeline">
           <button className="play" onClick={() => { if (index >= shift.checks.length - 1) setIndex(0); setPlaying(!playing); }}>
             {playing ? "Pause" : "Play"}
