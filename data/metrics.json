@@ -1,0 +1,128 @@
+{
+ "faults": [
+  {
+   "fault": 1,
+   "right": 0.982,
+   "found_runs": 10,
+   "median_minutes": 135
+  },
+  {
+   "fault": 2,
+   "right": 0.994,
+   "found_runs": 10,
+   "median_minutes": 105
+  },
+  {
+   "fault": 3,
+   "right": 0.0,
+   "found_runs": 0,
+   "median_minutes": null
+  },
+  {
+   "fault": 4,
+   "right": 0.992,
+   "found_runs": 10,
+   "median_minutes": 105
+  },
+  {
+   "fault": 5,
+   "right": 0.994,
+   "found_runs": 10,
+   "median_minutes": 90
+  },
+  {
+   "fault": 6,
+   "right": 0.999,
+   "found_runs": 10,
+   "median_minutes": 90
+  },
+  {
+   "fault": 7,
+   "right": 1.0,
+   "found_runs": 10,
+   "median_minutes": 60
+  },
+  {
+   "fault": 8,
+   "right": 0.901,
+   "found_runs": 10,
+   "median_minutes": 135
+  },
+  {
+   "fault": 9,
+   "right": 0.0,
+   "found_runs": 0,
+   "median_minutes": null
+  },
+  {
+   "fault": 10,
+   "right": 0.333,
+   "found_runs": 10,
+   "median_minutes": 195
+  },
+  {
+   "fault": 11,
+   "right": 0.993,
+   "found_runs": 10,
+   "median_minutes": 60
+  },
+  {
+   "fault": 12,
+   "right": 0.711,
+   "found_runs": 10,
+   "median_minutes": 75
+  },
+  {
+   "fault": 13,
+   "right": 0.86,
+   "found_runs": 10,
+   "median_minutes": 225
+  },
+  {
+   "fault": 14,
+   "right": 1.0,
+   "found_runs": 10,
+   "median_minutes": 60
+  },
+  {
+   "fault": 15,
+   "right": 0.0,
+   "found_runs": 0,
+   "median_minutes": null
+  },
+  {
+   "fault": 16,
+   "right": 0.679,
+   "found_runs": 10,
+   "median_minutes": 135
+  },
+  {
+   "fault": 17,
+   "right": 0.965,
+   "found_runs": 10,
+   "median_minutes": 150
+  },
+  {
+   "fault": 18,
+   "right": 0.895,
+   "found_runs": 10,
+   "median_minutes": 255
+  },
+  {
+   "fault": 19,
+   "right": 0.994,
+   "found_runs": 10,
+   "median_minutes": 60
+  },
+  {
+   "fault": 20,
+   "right": 0.725,
+   "found_runs": 10,
+   "median_minutes": 180
+  }
+ ],
+ "overall": 0.751,
+ "false_alarm": 0.014,
+ "test_runs_per_fault": 10,
+ "threshold": 0.2952
+}
